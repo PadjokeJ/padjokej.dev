@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Disallow: /ba1-epfl
+Disallow: /ba2-epfl
